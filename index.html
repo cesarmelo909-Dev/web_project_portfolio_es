@@ -20,11 +20,15 @@
     </header>
 
     <main>
-      <section id="about">
-        <div>
+      <section id="about" class="about">
+        <div class="about__content">
           <h1>Cesar Melo</h1>
-          <p>Desarrollador Full-Stack Junior | TypeScript, React, Node.js</p>
-          <p>
+
+          <p class="about__subtitle">
+            Desarrollador Full-Stack Junior | TypeScript, React, Node.js
+          </p>
+
+          <p class="about__description">
             Desarrollador web junior con experiencia práctica creando interfaces
             limpias y responsivas con HTML, CSS, JavaScript y React, así como
             implementando lógica básica de back-end. He trabajado en proyectos
@@ -34,94 +38,147 @@
             seguir aprendiendo, asumir nuevos retos y aprovechar oportunidades
             para crecer como desarrollador.
           </p>
-          <div>
-            <a href="files/HV Cesar Melo - 2026 - ES.pdf" download
-              >Descargar CV</a
-            >
+
+          <div class="about__actions">
+            <a href="files/HV-CesarMelo-2026-ES.pdf" download> Descargar CV </a>
+
             <a href="https://github.com/cesarmelo909-Dev">Enlace a GitHub</a>
+
             <a href="#contact">Hablemos</a>
           </div>
         </div>
-        <div>
+
+        <div class="about__image">
           <img
             src="images/cesar-melo-portrait.jpg"
             alt="Retrato de Cesar Melo"
           />
         </div>
       </section>
-
       <section id="skills">
         <h2>Habilidades y herramientas</h2>
         <ul>
-          <li><img src="images/html.svg" alt="" /><span>HTML</span></li>
-          <li><img src="images/css.svg" alt="" /><span>CSS</span></li>
+          <li><img src="images/html.svg" alt="HTML" /><span>HTML</span></li>
+          <li><img src="images/css.svg" alt="CSS" /><span>CSS</span></li>
           <li>
-            <img src="images/javascript.svg" alt="" /><span>JavaScript</span>
+            <img src="images/javascript.svg" alt="JS" /><span>JavaScript</span>
           </li>
-          <li><img src="images/git.svg" alt="" /><span>Git</span></li>
-          <li><img src="images/github.svg" alt="" /><span>GitHub</span></li>
+          <li><img src="images/git.svg" alt="GIT" /><span>Git</span></li>
           <li>
-            <img src="images/ai.svg" alt="" /><span>Herramientas de IA</span>
+            <img src="images/github.svg" alt="GITHUB" /><span>GitHub</span>
+          </li>
+          <li>
+            <img src="images/ai.svg" alt="AI TOOLS" /><span
+              >Herramientas de IA</span
+            >
           </li>
         </ul>
       </section>
 
-      <section id="projects">
+      <section id="projects" class="projects">
         <h2>Proyectos destacados</h2>
-        <article>
-          <a
-            href="https://cesarmelo909-dev.github.io/web_project_coffeeshop_es/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="images/project-coffeeshop.png"
-              alt="Vista previa de la página web de la cafetería"
-            />
-            <h3>Página web de una cafetería</h3>
-            <p>
-              Desarrollo de una landing page responsiva para una cafetería
-              siguiendo un brief de diseño. Incluye estructura semántica,
-              maquetación con Flexbox, creación de secciones nuevas y un
-              formulario de contacto funcional. Logro: Implementé desde cero el
-              diseño completo de la página, organicé el proyecto con buenas
-              prácticas y publiqué la versión final utilizando GitHub Pages.
-            </p>
-          </a>
-          <a
-            href="https://github.com/cesarmelo909-Dev/web_project_coffeeshop_es"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Abrir en GitHub</a
-          >
-        </article>
-        <article>
-          <a
-            href="https://cesarmelo909-dev.github.io/web_project_portfolio_es/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="images/project-portfolio.png"
-              alt="Vista previa de la página web de portafolio"
-            />
-            <h3>Página web de portafolio de proyectos</h3>
-            <p>
-              Desarrollo de una landing page responsiva para portafolio de
-              proyectos creando un brief de diseño. Incluye estructura
-              semántica, maquetación con Flexbox, creación de secciones nuevas y
-              un formulario de contacto funcional. Logro: Implementé desde cero
-              el diseño completo de la página, organicé el proyecto con buenas
-              prácticas y publiqué la versión final utilizando GitHub Pages.
-            </p>
-          </a>
-          <a
-            href="https://github.com/cesarmelo909-Dev/web_project_portfolio_es"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Abrir en GitHub</a
-          >
-        </article>
+
+        <div class="projects__grid">
+          <!-- Proyecto 1 -->
+          <article class="project-card">
+            <div class="project-card__cover">
+              <img
+                class="project-card__image"
+                src="images/project-coffeeshop.png"
+                alt="Vista previa de la página web de la cafetería"
+              />
+
+              <ul class="project-card__technologies">
+                <li><img src="images/html.svg" alt="HTML" /></li>
+                <li><img src="images/css.svg" alt="CSS" /></li>
+              </ul>
+            </div>
+
+            <div class="project-card__content">
+              <h3>Página web de una cafetería</h3>
+
+              <p>
+                Desarrollo de una landing page responsiva para una cafetería
+                siguiendo un brief de diseño. Incluye estructura semántica,
+                maquetación con Flexbox, creación de secciones nuevas y un
+                formulario de contacto funcional. Logro: Implementé desde cero
+                el diseño completo de la página, organicé el proyecto con buenas
+                prácticas y publiqué la versión final utilizando GitHub Pages.
+              </p>
+
+              <div class="project-card__links">
+                <a
+                  class="project-card__link project-card__link--demo"
+                  href="https://cesarmelo909-dev.github.io/web_project_coffeeshop_es/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Demo en vivo
+                </a>
+
+                <a
+                  class="project-card__link project-card__link--github"
+                  href="https://github.com/cesarmelo909-Dev/web_project_coffeeshop_es"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="images/github.svg" alt="" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="project-card">
+            <div class="project-card__cover">
+              <img
+                class="project-card__image"
+                src="images/project-portfolio.png"
+                alt="Vista previa de la página web de portafolio"
+              />
+
+              <ul class="project-card__technologies">
+                <li><img src="images/html.svg" alt="HTML" /></li>
+                <li><img src="images/css.svg" alt="CSS" /></li>
+              </ul>
+            </div>
+
+            <div class="project-card__content">
+              <h3>Página web de portafolio de proyectos</h3>
+
+              <p>
+                Desarrollo de un portafolio web responsivo para presentar mi
+                perfil profesional, habilidades y proyectos de desarrollo web.
+                Incluye estructura semántica, maquetación con Flexbox y CSS
+                Grid, diseño adaptable a diferentes dispositivos, tipografías
+                personalizadas y efectos visuales con CSS. Logro: Construí una
+                interfaz desde cero siguiendo un diseño de Figma, aplicando
+                buenas prácticas de organización y reutilización de estilos.
+              </p>
+              <div class="project-card__links">
+                <a
+                  class="project-card__link project-card__link--demo"
+                  href="https://cesarmelo909-dev.github.io/web_project_portfolio_es/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Demo en vivo
+                </a>
+
+                <a
+                  class="project-card__link project-card__link--github"
+                  href="https://github.com/cesarmelo909-Dev/web_project_portfolio_es"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="images/github.svg" alt="" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
       </section>
     </main>
 
